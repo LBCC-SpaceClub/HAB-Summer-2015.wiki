@@ -14,8 +14,8 @@ The project involves several parts:
 
   a. Terminal Node Controller, which interprets audio from the radio into digital signal using either:
 
-    * Hardware TNC board for Raspberry Pi.
+    * [Hardware TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Hardware-TNC-using-TNC-Pi) board for Raspberry Pi.
 
-    * Software TNC for personal computer. (Linux, Mac, or Windows)
+    * [Software TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Software-TNC-using-Dire-Wolf) for personal computer. (Linux, Mac, or Windows)
 
-  c. GPS mapping software or APRS system.
+  c. [GPS mapping software](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/GPS-Tracking-using-YAAC) like YAAC, or other APRS system.
