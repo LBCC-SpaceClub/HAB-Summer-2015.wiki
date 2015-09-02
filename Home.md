@@ -18,4 +18,4 @@ The project involves several parts:
 
     * [Software TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Software-TNC-using-Dire-Wolf) for personal computer. (Linux, Mac, or Windows)
 
-  c. [GPS mapping software](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/GPS-Tracking-using-YAAC) like YAAC, or other APRS system.
+  b. [GPS mapping software](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/GPS-Tracking-using-YAAC) like YAAC, or other APRS system.
