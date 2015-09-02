@@ -1,0 +1,1 @@
+We also built a portable GPS tracker using a Raspberry Pi 2 fitted with a [TNC-Pi shield](http://tnc-x.com/TNCPi.htm).  The hardware TNC allows the Raspberry Pi to spend more of it's limited processing power dealing with loading the rather large map files for the APRS software.
