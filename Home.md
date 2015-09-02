@@ -6,16 +6,16 @@ The project involves several parts:
 
 1. On-board cutdown system.
 
-  a. Burn circuit, built using common electrical components and hot nichrome wire.
+  * Burn circuit, built using common electrical components and hot nichrome wire.
 
-  b. [Code](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/tree/master/simplecutdown) to trigger the burn circuit.
+  * [Code](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/tree/master/simplecutdown) to trigger the burn circuit.
 
 2. Ground tracking station.
 
-  a. Terminal Node Controller, which interprets audio from the radio into digital signal using either:
+  * Terminal Node Controller, which interprets audio from the radio into digital signal using either:
 
-    * [Hardware TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Hardware-TNC-using-TNC-Pi) board for Raspberry Pi.
+    a. [Hardware TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Hardware-TNC-using-TNC-Pi) board for Raspberry Pi.
 
-    * [Software TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Software-TNC-using-Dire-Wolf) for personal computer. (Linux, Mac, or Windows)
+    b. [Software TNC](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/Software-TNC-using-Dire-Wolf) for personal computer. (Linux, Mac, or Windows)
 
-  b. [GPS mapping software](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/GPS-Tracking-using-YAAC) like YAAC, or other APRS system.
+  * [GPS mapping software](https://github.com/LBCC-SpaceClub/HAB-Summer-2015/wiki/GPS-Tracking-using-YAAC) like YAAC, or other APRS system.
